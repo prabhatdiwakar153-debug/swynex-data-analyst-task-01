@@ -1,0 +1,18 @@
+SWYNEX TECHNOLOGIES – DATA ANALYST INTERNSHIP
+TASK 01: CLEAN TRANSACTION RECORDS
+
+Start by opening README.md. It explains the task, cleaning steps, results,
+assumptions, validation checks, and how to rerun the Python script.
+
+Main deliverables:
+- clean-retail-sales.csv
+- quality-log.csv
+- completed-validation-template.csv
+- quarantined-records.csv
+
+The original input files are included for reference. They have not been
+overwritten. The Python script is included so the cleaning process can be
+reproduced.
+
+Before submitting, open the files and make sure you understand the steps
+and results. Do not claim screenshots or evidence that you have not captured.

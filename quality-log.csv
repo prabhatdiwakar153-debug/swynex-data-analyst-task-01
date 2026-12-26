@@ -1,0 +1,13 @@
+check,result,notes
+Input rows,525,Rows read from the original CSV.
+Exact duplicate rows removed,25,Kept the first copy of each exact duplicate row.
+Rows after exact duplicate removal,500,Distinct rows remaining after exact duplicate removal.
+Invalid-date rows after deduplication,10,Rows that did not match the required YYYY-MM-DD date format.
+Rows with missing unit_price after deduplication,8,Rows with a blank unit_price.
+Rows with both invalid date and missing unit_price,1,Counted once in the quarantine total.
+Unique quarantined rows,17,Rows removed from the clean output because of invalid date and/or missing unit_price.
+Accepted rows in clean CSV,483,Rows remaining after duplicate removal and quarantine.
+Valid returned rows,39,Returned records retained; sales_amount set to 0.
+Valid non-returned rows,444,Sales calculated as quantity multiplied by unit_price.
+Category labels trimmed,8,Leading/trailing spaces removed from accepted category labels; no category names/capitalisation changed.
+Reconciliation check,483,Must equal accepted rows.
